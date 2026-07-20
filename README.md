@@ -116,6 +116,8 @@ Real-time chat app with JWT + Email OTP auth, typing indicators, media sharing, 
 Full-stack inventory and sales management system with dashboards for revenue tracking.
 <br/>
 `JavaScript` `Node.js` `Express` `MySQL`
+<br/>
+🔗 [Live Demo](https://grocery-management-system-sandy.vercel.app/)
 
 </td>
 </tr>
