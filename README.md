@@ -5,7 +5,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Live%20Projects-Render-2563EB?style=for-the-badge&logo=render&logoColor=white)](https://github.com/KaranGade24?tab=repositories)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/karangade24)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karan-gade-998087321/)
 [![Gmail](https://img.shields.io/badge/Email-gadekaran24%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gadekaran24@gmail.com)
 
