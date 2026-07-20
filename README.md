@@ -132,6 +132,8 @@ Full-stack inventory and sales management system with dashboards for revenue tra
 
 <br/>
 
+[![Karan's GitHub stats](https://github-stats-extended.vercel.app/api?username=KaranGade24)](https://github.com/KaranGade24)
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranGade24&layout=compact&hide_border=true&cache_seconds=1800" alt="Top Languages" height="165"/>
 
 </div>
