@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime&family=Press+Start+2P&family=VT323&family=Pixelify+Sans:wght@400..700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "Courier Prime", "VT323", monospace;
+  --font-pixel: "Pixelify Sans", sans-serif;
+  --font-retro: "Press Start 2P", cursive;
+}
+
+/* Win95 authentic styling */
+.win95-bg {
+  background-color: #c0c0c0;
+}
+
+.win95-desktop {
+  background-color: #008080; /* Classic Teal */
+}
+
+/* Outset 3D border (Windows 95 style) */
+.win95-outset {
+  border: 2px solid;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  border-right-color: #808080;
+  border-bottom-color: #808080;
+  box-shadow: inset 1px 1px 0px #dfdfdf, 1px 1px 0px #0a0a0a;
+}
+
+/* Inset 3D border (for inputs, textareas, sunken areas) */
+.win95-inset {
+  border: 2px solid;
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  background-color: #ffffff;
+  box-shadow: inset 1px 1px 0px #0a0a0a, 1px 1px 0px #dfdfdf;
+}
+
+/* Button normal state */
+.win95-btn {
+  background-color: #c0c0c0;
+  border: 2px solid;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  border-right-color: #808080;
+  border-bottom-color: #808080;
+  box-shadow: inset 1px 1px 0px #dfdfdf, 1px 1px 0px #0a0a0a;
+  padding: 4px 12px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Button active/pressed state */
+.win95-btn:active:not(:disabled), .win95-btn-pressed {
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  box-shadow: inset 1px 1px 0px #0a0a0a, 1px 1px 0px #dfdfdf;
+  padding: 5px 11px 3px 13px; /* visual push-down effect */
+}
+
+.win95-btn:disabled {
+  color: #808080;
+  text-shadow: 1px 1px 0px #ffffff;
+  cursor: not-allowed;
+}
+
+/* Custom scrollbar for Win95 theme */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: repeating-conic-gradient(#c0c0c0 0% 25%, #dfdfdf 0% 50%) 50% / 4px 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  border-right-color: #808080;
+  border-bottom-color: #808080;
+  box-shadow: inset 1px 1px 0px #dfdfdf;
+}
+
+::-webkit-scrollbar-thumb:active {
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+/* CRT monitor scanlines effect */
+.crt-overlay {
+  position: relative;
+}
+.crt-overlay::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.15) 50%);
+  background-size: 100% 4px;
+  z-index: 50;
+  pointer-events: none;
+}
+
+/* Authentic Windows 95 grid background */
+.desktop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  grid-auto-rows: 85px;
+  gap: 16px;
+  padding: 20px;
+  height: calc(100vh - 48px);
+  align-content: flex-start;
+}
+

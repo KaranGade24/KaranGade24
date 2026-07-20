@@ -1,0 +1,6 @@
+{
+  "name": "Windows 95 Portfolio",
+  "description": "A retro Windows 95 style interactive portfolio showcasing projects, education, and skills of Karan Gade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

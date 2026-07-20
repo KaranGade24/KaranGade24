@@ -5,6 +5,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Live%20Projects-Render-2563EB?style=for-the-badge&logo=render&logoColor=white)](https://github.com/KaranGade24?tab=repositories)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karan-gade-998087321/)
 [![Gmail](https://img.shields.io/badge/Email-gadekaran24%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gadekaran24@gmail.com)
 
@@ -63,6 +64,7 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 </div>
 
