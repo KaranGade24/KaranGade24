@@ -127,9 +127,8 @@ Full-stack inventory and sales management system with dashboards for revenue tra
 
 <div align="center">
 
-[![Karan's GitHub stats](https://github-stats-extended.vercel.app/api?username=KaranGade24)](https://github.com/KaranGade24)
+<!-- [![Karan's GitHub stats](https://github-stats-extended.vercel.app/api?username=KaranGade24)](https://github.com/KaranGade24) -->
 
-<!-- <img src="https://github-readme-stats.vercel.app/api?username=KaranGade24&show_icons=true&theme=default&hide_border=true" alt="Karan's GitHub Stats" height="165"/> -->
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=KaranGade24&hide_border=true" alt="Karan's GitHub Streak" height="165"/>
 
 <br/>
