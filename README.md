@@ -16,8 +16,8 @@
 ### 🚀 About Me
 
 - 🎓 B.E. in **Electronics & Telecommunication Engineering** — JSPM's Narhe Technical Campus, Pune (CGPA: 9.04)
-- 💻 Full Stack Web Developer specializing in the **MERN stack**
-- 🤖 Recently focused on integrating **Generative AI (Google Gemini API)** into production web apps
+- 💻 Full Stack Web & Mobile Developer specializing in the **MERN stack** and **React Native (Expo)**
+- 🤖 Building **Generative AI** features with LangGraph, LangChain, and the Google Gemini API
 - 🌱 Currently exploring: LLM-powered features, streaming AI interfaces, and scalable backend architecture
 - 💼 Completed an internship at **RAME Publication**, contributing to a publication management system
 - 📫 Reach me at **gadekaran24@gmail.com**
@@ -42,6 +42,9 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![NativeWind](https://img.shields.io/badge/NativeWind-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Backend & Databases**
 <br/>
@@ -56,6 +59,8 @@
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **Tools & Platforms**
 <br/>
@@ -71,6 +76,14 @@
 ---
 
 ### 🌟 Featured Projects
+
+**🛍️ [DukaanVoice — Voice-First Shop Management App](https://github.com/KaranGade24/DukaanVoice)**
+<br/>
+Multilingual kirana shop app with Android APKs, POS and inventory workflows, and a Gemini + LangGraph voice/text billing assistant. Includes barcode scanning, customer khata, supplier management, stock alerts, receipts, and an offline SQLite cache.
+<br/>
+`React Native` `Expo` `NativeWind` `Express 5` `MongoDB` `LangGraph` `Gemini` `SQLite`
+<br/>
+🔗 [Android APK v1.0.0](https://github.com/KaranGade24/DukaanVoice/releases/tag/v1.0.0) · [Live Web App](https://dukaan-voice-chi.vercel.app)
 
 <table>
 <tr>
@@ -131,7 +144,9 @@ Full-stack inventory and sales management system with dashboards for revenue tra
 
 <!-- [![Karan's GitHub stats](https://github-stats-extended.vercel.app/api?username=KaranGade24)](https://github.com/KaranGade24) -->
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KaranGade24&hide_border=true" alt="Karan's GitHub Streak" height="165"/>
+The streak card shows total contributions, current streak, and longest streak.
+
+<img src="https://streak-stats.demolab.com/?user=KaranGade24&hide_border=true" alt="Karan's GitHub contribution streak, including current and longest streaks" height="165"/>
 
 <br/>
 
