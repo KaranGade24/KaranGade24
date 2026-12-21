@@ -83,7 +83,7 @@ Multilingual kirana shop app with Android APKs, POS and inventory workflows, and
 <br/>
 `React Native` `Expo` `NativeWind` `Express 5` `MongoDB` `LangGraph` `Gemini` `SQLite`
 <br/>
-🔗 [Android APK v1.0.0](https://github.com/KaranGade24/DukaanVoice/releases/tag/v1.0.0) · [Live Web App](https://dukaan-voice-chi.vercel.app)
+🔗 [Android APK v1.0.0](https://github.com/KaranGade24/DukaanVoice/releases/tag/v1.0.0)
 
 <table>
 <tr>

@@ -72,7 +72,7 @@ export default function ResumeApp() {
 
   return (
     <div className="flex flex-col h-full bg-[#c0c0c0] text-black">
-      <div className="flex flex-wrap items-center justify-between gap-2 p-1.5 border-b border-gray-400 bg-gray-200 select-none text-xs">
+      <div className="resume-print-toolbar flex flex-wrap items-center justify-between gap-2 p-1.5 border-b border-gray-400 bg-gray-200 select-none text-xs">
         <div className="flex flex-wrap items-center gap-1.5">
           <a
             href={PDF_RESUME_URL}
@@ -95,8 +95,8 @@ export default function ResumeApp() {
         <span className="text-[10px] text-gray-500 font-mono pr-2">Resume - Updated Dec 2026</span>
       </div>
 
-      <div className="flex-1 bg-gray-600 p-3 md:p-4 overflow-y-auto flex justify-center">
-        <article className="w-full max-w-[720px] bg-white p-5 md:p-8 shadow-2xl border-4 border-double border-gray-400 text-black font-sans leading-relaxed text-xs select-text">
+      <div className="resume-print-scroll flex-1 bg-gray-600 p-3 md:p-4 overflow-y-auto flex justify-center">
+        <article className="resume-print-sheet w-full max-w-[720px] bg-white p-5 md:p-8 shadow-2xl border-4 border-double border-gray-400 text-black font-sans leading-relaxed text-xs select-text">
           <header className="text-center pb-4 border-b-2 border-gray-300">
             <h1 className="text-2xl font-extrabold text-blue-950 uppercase tracking-wide">Karan Gade</h1>
             <p className="text-xs text-blue-900 font-bold mt-1">Full Stack Web &amp; Mobile Developer (MERN, React Native) | AI-Integrated Applications</p>

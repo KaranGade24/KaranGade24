@@ -120,7 +120,7 @@ export default function Window({
         top: isMaximized ? 0 : `${position.y}px`,
         position: "absolute"
       }}
-      className={`bg-[#c0c0c0] border-t-white border-l-white border-b-black border-r-black border-2 flex flex-col overflow-hidden shadow-xl transition-all duration-75 select-none ${
+      className={`bg-[#c0c0c0] border-t-white border-l-white border-b-black border-r-black border-2 flex flex-col overflow-hidden shadow-xl transition-all duration-75 select-none ${id === "resume" ? "resume-print-window" : ""} ${
         isActive ? "" : "opacity-95"
       }`}
     >
@@ -128,7 +128,7 @@ export default function Window({
       <div
         onPointerDown={handlePointerDown}
         onDoubleClick={handleTitleDoubleClick}
-        className={`flex items-center justify-between p-1 select-none cursor-default ${
+        className={`resume-window-chrome flex items-center justify-between p-1 select-none cursor-default ${
           isActive
             ? "bg-[#000080] text-white" /* Active Dark Blue */
             : "bg-[#808080] text-gray-300" /* Inactive Dark Gray */
@@ -167,7 +167,7 @@ export default function Window({
       </div>
 
       {/* Classic Menu Bar */}
-      <div className="flex gap-4 px-2 py-0.5 text-xs border-b-[#808080] border-b bg-[#c0c0c0] text-black select-none font-sans">
+      <div className="resume-window-chrome flex gap-4 px-2 py-0.5 text-xs border-b-[#808080] border-b bg-[#c0c0c0] text-black select-none font-sans">
         <span className="px-1 hover:bg-[#000080] hover:text-white cursor-pointer">File</span>
         <span className="px-1 hover:bg-[#000080] hover:text-white cursor-pointer">Edit</span>
         <span className="px-1 hover:bg-[#000080] hover:text-white cursor-pointer">View</span>
@@ -175,7 +175,7 @@ export default function Window({
       </div>
 
       {/* Outer wrapper and children workspace scroll area */}
-      <div className="flex-1 overflow-hidden relative bg-[#c0c0c0] p-1 select-text">
+      <div className={`flex-1 overflow-hidden relative bg-[#c0c0c0] p-1 select-text ${id === "resume" ? "resume-window-body" : ""}`}>
         <div className="win95-inset h-full bg-[#c0c0c0] overflow-hidden flex flex-col select-text">
           {children}
         </div>

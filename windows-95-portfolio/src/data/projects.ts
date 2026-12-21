@@ -5,7 +5,7 @@ export const PROJECTS_DATA: Project[] = [
     id: "dukaan-voice",
     name: "DukaanVoice - Voice-First Shop Management",
     githubUrl: "https://github.com/KaranGade24/DukaanVoice",
-    liveUrl: "https://dukaan-voice-chi.vercel.app",
+    releaseUrl: "https://github.com/KaranGade24/DukaanVoice/releases/tag/v1.0.0",
     primaryLanguage: "React Native / Expo / Node.js / Gemini AI",
     description: "A multilingual shop-management app for Indian kirana stores, combining an Expo mobile client with an Express and MongoDB backend and an optional Gemini-powered voice billing assistant.",
     bullets: [

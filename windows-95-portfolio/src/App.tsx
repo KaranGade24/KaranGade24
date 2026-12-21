@@ -154,6 +154,7 @@ export default function App() {
     setMaxZIndex(nextZ);
 
     const projectIds = [
+      "dukaan-voice",
       "surveillance-client",
       "surveillance-admin",
       "ai-chat-app",

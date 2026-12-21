@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Search, Globe, ChevronLeft, ChevronRight, Home, RotateCw, ExternalLink, Github, Code, Calendar } from "lucide-react";
+import { Search, Globe, ChevronLeft, ChevronRight, Home, RotateCw, ExternalLink, Github, Code, Calendar, Download } from "lucide-react";
 import { PROJECTS_DATA } from "../../data/projects";
 import { Project } from "../../types";
 
@@ -283,7 +283,14 @@ export default function InternetExplorer({
                     </div>
                   </div>
                 )}
-                {!["ai-chat-app", "volt-box", "chat-flow", "surveillance-client"].includes(selectedProject.id) && (
+                {selectedProject.id === "dukaan-voice" && (
+                  <div className="max-w-sm mx-auto text-left font-sans text-[11px] text-gray-700 space-y-1.5">
+                    <div className="flex items-center gap-2 font-bold text-blue-950"><span className="text-xl">🛍️</span> DukaanVoice Android App</div>
+                    <p>Released for Android in English, Hindi, and Marathi. Includes shop billing, inventory, and a voice assistant.</p>
+                    <p className="font-mono text-[10px]">APK builds: Universal · ARM64 · ARMv7</p>
+                  </div>
+                )}
+                {!["ai-chat-app", "volt-box", "chat-flow", "surveillance-client", "dukaan-voice"].includes(selectedProject.id) && (
                   <div className="text-gray-500 italic select-none py-2 font-sans">
                     Console application simulator ready to run. Link below.
                   </div>
@@ -313,6 +320,18 @@ export default function InternetExplorer({
                 >
                   <Globe size={12} className="text-blue-900 animate-pulse" />
                   <span>Access Live Application</span>
+                  <ExternalLink size={10} className="text-blue-500" />
+                </a>
+              )}
+              {selectedProject.releaseUrl && (
+                <a
+                  href={selectedProject.releaseUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="win95-btn inline-flex items-center gap-1.5 bg-blue-50 text-blue-900 border-blue-400 font-bold text-xs hover:bg-blue-100 py-1.5 px-4"
+                >
+                  <Download size={12} className="text-blue-900" />
+                  <span>Android APK Release</span>
                   <ExternalLink size={10} className="text-blue-500" />
                 </a>
               )}

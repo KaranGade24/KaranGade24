@@ -17,6 +17,7 @@ export interface Project {
   name: string;
   githubUrl: string;
   liveUrl?: string;
+  releaseUrl?: string;
   primaryLanguage: string;
   description: string;
   bullets: string[];
