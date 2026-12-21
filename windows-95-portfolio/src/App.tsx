@@ -392,7 +392,9 @@ export default function App() {
             {PROJECTS_DATA.map((proj) => {
               // Custom vintage icon selectors
               let icon = "⚙️";
-              if (proj.id === "surveillance-client" || proj.id === "surveillance-admin") {
+              if (proj.id === "dukaan-voice") {
+                icon = "🛍️";
+              } else if (proj.id === "surveillance-client" || proj.id === "surveillance-admin") {
                 icon = "📹";
               } else if (proj.id === "ai-chat-app") {
                 icon = "🤖";

@@ -2,6 +2,22 @@ import { Project } from "../types";
 
 export const PROJECTS_DATA: Project[] = [
   {
+    id: "dukaan-voice",
+    name: "DukaanVoice - Voice-First Shop Management",
+    githubUrl: "https://github.com/KaranGade24/DukaanVoice",
+    liveUrl: "https://dukaan-voice-chi.vercel.app",
+    primaryLanguage: "React Native / Expo / Node.js / Gemini AI",
+    description: "A multilingual shop-management app for Indian kirana stores, combining an Expo mobile client with an Express and MongoDB backend and an optional Gemini-powered voice billing assistant.",
+    bullets: [
+      "Released v1.0.0 for Android with universal, ARM64, and ARMv7 APKs; supports English, Hindi, and Marathi.",
+      "Built an Express 5 REST API with MongoDB/Mongoose, 12 models, and 50+ endpoints across authentication, inventory, sales, customers, suppliers, and purchases.",
+      "Added a Gemini and LangGraph voice/text billing assistant with 24 tool-calling functions; sales require a single-use server-issued confirmation token.",
+      "Implemented POS billing, barcode scanning, cash/UPI/credit payments, customer khata, supplier purchasing, stock alerts, PDF receipts, and speech input.",
+      "Added a native Android SQLite offline cache with a 50 MB cap and eviction."
+    ],
+    date: "Dec 2026"
+  },
+  {
     id: "surveillance-client",
     name: "Surveillance System (Client Side)",
     githubUrl: "https://github.com/KaranGade24/surveillance-system-clientSide",
